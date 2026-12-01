@@ -28,17 +28,12 @@ Most notably, v2.8 makes new US nodes now default to the LongTurbo preset, which
 
 PhillyMesh started supporting MeshCore! Why? Well, a few things converged in the summer of 2026 to make this happen.
 
-Some of the folks in our community who study the airwaves with science™ started noticing, and then were able to prove in quantifiable ways that the Meshtastic LongFast network was starting to underperform. This was due to a multitude of factors, some of which were nodes with less-than-ideal telemetry configurations, nodes that weren't updated to new firmwares, and some inherent limitations of the Meshtastic project that meant that networks as large as ours just don't fare as well. 
+- We conducted our [Summer of Testing different presets](https://phillymesh.net/2026/08/12/freq-testing-report/)
+- We were still very disappointed in the results
+- We found out that [the only Meshtastic preset that is FCC-compliant is LongTurbo](https://phillymesh.net/2026/09/02/fcc-regulations/), and we knew from the first bullet point that LongTurbo didn't work well in Philly
+- We tested MeshCore and discovered that the small improvements that the project has made to mesh communications over Meshtastic go a long way to make a 500 kHz bandwidth mesh network viable.
 
-We had also heard rumors that Meshtastic would be changing the default preset from LongFast to LongTurbo (we didn't know why at the time), so some of the Operations Division folks thought this would be the ideal time to test out different Meshtastic presets to see what performs the best in our fair city of Philadelphia. That way, if people were moving anyway, we could recommend what actually works well here, and not just what the project recommends as the default. Many other areas of the country (the Bay Area, NYC, Las Vegas, etc) have had their own preset recommendations for years, so it didn't seem that outlandish that we might recommend something similar. [Read more about the results of our summer of testing here.](https://phillymesh.net/2026/08/12/freq-testing-report/)
-
-After testing many different Meshtastic presets, our results were still lackluster and disappointing. These results, combined with the revelation that LongTurbo is the only FCC-compliant preset in the US (and thus, our only option to officially recommend) pushed our science-y folks to start testing out MeshCore at FCC-compliant settings. 
-
-There are some inherent advantages to the MeshCore project that allowed it to perform better at a sub-optimal frequency bandwidth. These technology advantages are outlined in our [FCC Regulations and MeshCore 500 Announcement](https://phillymesh.net/2026/09/02/fcc-regulations/).
-
-It should be noted that we are hearing rumors that the Meshtastic project will be attempting to incorporate some of those technology advantages into their own project in the (future) Meshtastic v3.0 firmware. A byproduct of that will be that v3.0 will likely be incompatible with old firmware versions. We expect there will still be several more versions of Meshtastic v2.X that come out before this major breaking release.
-
-As much as possible, the PhillyMesh infrastructure nodes have dual radios that support both Meshtastic LongTurbo and MeshCore on 500 kHz, but for individuals that have to choose one or the other, MeshCore is currently the favorite.
+It should be noted that when Meshtastic v3.0 comes out, we expect them to incorporate some of the improvements from MeshCore, and that will make Meshtastic LongTurbo more viable in our area. As much as possible, the PhillyMesh infrastructure nodes have dual radios that support both Meshtastic LongTurbo and MeshCore on 500 kHz, but for individuals that have to choose one or the other, MeshCore is currently the favorite.
 
 If this is your first time hearing about all this, please revisit [the PhillyMesh homepage](https://phillymesh.net/) where you will find our recommended (FCC-compliant) settings for both Meshtastic and MeshCore. For the most part, all Meshtastic hardware can also be flashed with MeshCore and it's not more difficult to change than updating your firmware. You can always switch between the two projects and many of us frequently do!
 
@@ -97,3 +92,9 @@ Travel back with me all the way to 2022: there's no mesh network in Philadelphia
 Flash forward four years and while the mesh landscape in Philly is much more robust, a node at Bok would still be a great way to improve coverage across South and Southwest Philly. I met Mark from [Philly Wisper](https://phillywisper.net/), Philly's local, privacy-focused Internet Service Provider, who offered us a spot in their tower on top of Bok. The Bok node was installed in September and has been a stellar addition to our network ever since.
 
 {{< figure src="/images/uploads/2026-12-01-quarterly-mesh-update/bok-install.jpg" alt="Bok Install" >}}
+
+# Newsletter Sign-Up
+
+This is the first (and hopefully not last) installment of our quarterly-ish PhillyMesh newsletter.
+
+{{< newsletter-button />}}
