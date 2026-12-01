@@ -43,7 +43,7 @@ For some folks, moving to MeshCore means being able to play with many new projec
 
 {{< figure src="/images/uploads/2026-12-01-quarterly-mesh-update/meshmapper.png" alt="MeshMapper" >}}
 
-Have you ever been struck by the desire to plot actual mesh network coverage on a map around you? Well, MeshMapper makes that possible! The MeshMapper project built an app that allows you to take any companion radio, send pings to repeaters around you, and plot the results on a map. This means you can get a decent-ish idea of whether there is MeshCore coverage in your local area. There are leaderboards that encourage people to wardrive (or walk-walk, or walk-bike) often enough that the map can be continually updated. 
+Have you ever been struck by the desire to plot actual mesh network coverage on a map around you? Well, MeshMapper makes that possible! The MeshMapper project built an app that allows you to take any companion radio, send pings to repeaters around you, and plot the results on a map. This means you can get a decent-ish idea of whether there is MeshCore coverage in your local area. There are leaderboards that encourage people to wardrive (or war-walk, or war-bike) often enough that the map can be continually updated. 
 
 Boda worked with the MeshMapper admins to create a super-region for the entire Mid-Atlantic area. Check out the mapped coverage [on the MeshMapper website](https://midatl.meshmapper.net/?preset=all&m=std&l=rep.rcov.nz&cm=eff&lat=39.95641&lon=-75.15869&zoom=11.86). Contributing is as simple as downloading the MeshMapper app, connecting your companion node, and clicking "go" to send pings.
 
@@ -71,7 +71,7 @@ And, of course, we had to take the obligatory "radio family picture" of all the 
 
 # Recap: Kyle and Alpaca Outreach Talks
 
-Kyle and AlpacaWhacka gave a couple of talks this fall, one to GCARC (Gloucester County Amateur Radio Club) and one to Montco ARES/RACES.
+Kyle and AlpacaWhacka gave a couple of talks this fall to GCARC (Gloucester County Amateur Radio Club), PAARC (Pottstown Area Amateur Radio Club), and Montco ARES/RACES.
 
 They talked about moving from Meshtastic to MeshCore and PhillyMesh's summer of testing. They also helped several folks flash nodes to MeshCore and discussed new installations across the South Jersey area.
 
@@ -95,6 +95,8 @@ Flash forward four years and while the mesh landscape in Philly is much more rob
 
 # Newsletter Sign-Up
 
-This is the first (and hopefully not last) installment of our quarterly-ish PhillyMesh newsletter.
+This is the first (and hopefully not last) installment of our quarterly-ish PhillyMesh newsletter. Got ideas, feedback, or want to connected? Reach out to us at hello@phillymesh.net or on Discord.
 
 {{< newsletter-button />}}
+
+\- Boda
