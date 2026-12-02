@@ -9,7 +9,7 @@ categories:
 tags:
   - meshtastic
   - meshcore
-#cspell:ignore LongTurbo LongFast MeshMapper MCOimg gobird gobirds Keymind AlpacaWhacka GCARC Montco ARES Wisper Callowhill PhilTel Naveen Arcadia Frankford CascadiaMesh wardrive cyberdecks Gurt MeshSeq mxdash PAARC Pottstown
+#cspell:ignore LongTurbo LongFast MeshMapper MCOimg gobird gobirds Keymind AlpacaWhacka GCARC Montco ARES Wisper Callowhill PhilTel Naveen Arcadia Frankford CascadiaMesh wardrive cyberdecks Gurt MeshSeq mxdash PAARC Pottstown Mcoming
 ---
 
 We're trying a new thing! For those who want to be part of the community but can't keep up with a Discord server, this is for you.
@@ -20,7 +20,7 @@ Every quarter (ish) one of us will attempt to do a round-up of everything that's
 
 # New Firmware Update Moves Meshtastic to LongTurbo (Finally)
 
-Meshtastic's long-awaited v2.8 came out this quarter. There are new featuers that you can read about in [this great write-up from the Meshtastic team about v2.8.](https://meshtastic.org/blog/lets-talk-about-2-8/)
+Meshtastic's long-awaited v2.8 came out this quarter. There are new features that you can read about in [this great write-up from the Meshtastic team about v2.8.](https://meshtastic.org/blog/lets-talk-about-2-8/)
 
 Most notably, v2.8 makes new US nodes default to the LongTurbo preset, which is incompatible with the old US default, LongFast. This means that by default, new folks who flash their nodes will not be able to communicate with nodes and networks that are on the old default. More information about why is below.
 
