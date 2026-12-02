@@ -37,7 +37,9 @@ header nav {
 .pm-discord:hover, .pm-discord:focus-visible { background: #4752C4; }
 .pm-discord svg { width: 1.4em; height: 1.4em; fill: currentColor; flex-shrink: 0; }
 .pm-newsletter {
-  display: inline-flex;
+  display: flex;
+  width: fit-content;
+  margin: 1em auto;
   align-items: center;
   gap: 0.6em;
   padding: 0.9em 2em;
