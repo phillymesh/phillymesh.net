@@ -9,6 +9,7 @@ categories:
 tags:
   - meshtastic
   - meshcore
+  - newsletter
 #cspell:ignore LongTurbo LongFast MeshMapper MCOimg gobird gobirds Keymind AlpacaWhacka GCARC Montco ARES Wisper Callowhill PhilTel Naveen Arcadia Frankford CascadiaMesh wardrive cyberdecks Gurt MeshSeq mxdash PAARC Pottstown Mcoming
 ---
 
@@ -41,7 +42,7 @@ If this is your first time hearing about all this, please revisit [the PhillyMes
 
 For some folks, moving to MeshCore means being able to play with many new projects that are MeshCore-only, including [MeshMapper](https://meshmapper.net/)!
 
-{{< figure src="/images/uploads/2026-12-01-quarterly-mesh-update/meshmapper.png" alt="MeshMapper" >}}
+![MeshMapper](/images/uploads/2026-12-01-quarterly-mesh-update/meshmapper.png)
 
 Have you ever been struck by the desire to plot actual mesh network coverage on a map around you? Well, MeshMapper makes that possible! The MeshMapper project built an app that allows you to take any companion radio, send pings to repeaters around you, and plot the results on a map. This means you can get a decent idea of whether there is MeshCore coverage in your local area. There are leaderboards that encourage people to wardrive (or war-walk, or war-bike) often enough that the map is continually updated.
 
@@ -55,7 +56,7 @@ Have you been seeing a lot of cool images on MeshCore lately? The [MCOimg image 
 
 Folks in Philly have been getting super into sending images of different birds in the `#gobird` channel (not to be confused with the `#gobirds` channel, which is for griping about the Eagles). If your MeshCore client doesn't support MCOimg images, feel free to check out our [#mcoimg Discord channel](https://discord.com/channels/1350649001313173526/1574199404955566100) which mirrors MCOimg images seen on our local mesh.
 
-{{< figure src="/images/uploads/2026-12-01-quarterly-mesh-update/mcoimg.png" alt="Mcoming" >}}
+![Mcoming](/images/uploads/2026-12-01-quarterly-mesh-update/mcoimg.png)
 
 # Cool Project Spotlight: MeshSeq
 
@@ -63,7 +64,7 @@ Gurt was inspired by MCOimg images to create the audio equivalent. A small, comp
 
 Use their website [meshseq.mxdash.net](https://meshseq.mxdash.net/) to encode or decode musical messages. Check out the ones other people have been sending in the `#meshseq` channel.
 
-{{< figure src="/images/uploads/2026-12-01-quarterly-mesh-update/meshseq.png" alt="MeshSeq" >}}
+![MeshSeq](/images/uploads/2026-12-01-quarterly-mesh-update/meshseq.png)
 
 I can't wait for a developer to integrate a play button straight into their Meshcore app. How cool would it be to listen to the Corescope live packet map with these songs playing whenever they're sent? Oh yeah, did you know if you watch the [Corescope live map](https://corescope500.phlm.sh/#/live) with the volume up each packet observed makes a sound? There's music all over MeshCore if you know where to look!
 
@@ -77,7 +78,7 @@ Frankford Hall was a great host to this group of nerds once again! We ate and dr
 
 And, of course, we had to take the obligatory "family picture" of all the radios we brought with us.
 
-{{< figure src="/images/uploads/2026-12-01-quarterly-mesh-update/holiday-meetup.jpg" alt="Holiday Radio Christmas Card" >}}
+![Holiday Radio Christmas Card](/images/uploads/2026-12-01-quarterly-mesh-update/holiday-meetup.jpg)
 
 # Recap: Kyle and Alpaca Outreach Talks
 
@@ -87,7 +88,7 @@ They talked about moving from Meshtastic to MeshCore and PhillyMesh's summer of 
 
 Reach out to Kyle Y and AlpacaWhacka if you have an amateur radio club that might be interested in hosting an event like this!
 
-{{< figure src="/images/uploads/2026-12-01-quarterly-mesh-update/gcarc.jpg" alt="Radio event" >}}
+![Radio event](/images/uploads/2026-12-01-quarterly-mesh-update/gcarc.jpg)
 
 # Alternate MeshCore Firmware Spotlight: Keymind
 
@@ -103,7 +104,7 @@ Travel back with me all the way to 2022: there's no mesh network in Philadelphia
 
 Flash forward four years, and while the mesh landscape in Philly is much more robust, a node at Bok would still be a great way to improve coverage across South and Southwest Philly. I met Mark from [Philly Wisper](https://phillywisper.net/), Philly's local, privacy-focused Internet Service Provider, who offered us a spot in their tower on top of Bok. The Bok node was installed in September and has been a stellar addition to our network ever since.
 
-{{< figure src="/images/uploads/2026-12-01-quarterly-mesh-update/bok-install.jpg" alt="Bok Install" >}}
+![Bok Install](/images/uploads/2026-12-01-quarterly-mesh-update/bok-install.jpg)
 
 Do you have a great potential location for a new node? Let us know! We'd love to scout it out with you (and we may even provide some of our very limited hardware if it's a prime enough location).
 
