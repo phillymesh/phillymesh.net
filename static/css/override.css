@@ -36,6 +36,23 @@ header nav {
 }
 .pm-discord:hover, .pm-discord:focus-visible { background: #4752C4; }
 .pm-discord svg { width: 1.4em; height: 1.4em; fill: currentColor; flex-shrink: 0; }
+.pm-newsletter {
+  display: flex;
+  width: fit-content;
+  margin: 1em auto;
+  align-items: center;
+  gap: 0.6em;
+  padding: 0.9em 2em;
+  border-radius: 10px;
+  background: var(--link-color);
+  color: var(--bg-color) !important;
+  font-size: 1.25em;
+  font-weight: bold;
+  text-decoration: none !important;
+  border: none !important;
+}
+.pm-newsletter:hover, .pm-newsletter:focus-visible { filter: brightness(1.15); }
+.pm-newsletter svg { width: 1.4em; height: 1.4em; fill: currentColor; flex-shrink: 0; }
 .pm-discord-note { display: block; margin-top: 0.6em; font-size: 0.9em; color: var(--post-info-color); }
 
 .pm-switch > input { position: absolute; opacity: 0; pointer-events: none; }
